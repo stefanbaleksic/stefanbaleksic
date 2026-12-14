@@ -1,1 +1,1 @@
-Icons in this folder are from Remix Icon (https://remixicon.com), version 4.9.1, licensed under Apache-2.0. The fill colour was changed for light and dark themes.
+Icons in this folder are from Remix Icon (https://remixicon.com), version 4.9.1, licensed under Apache-2.0. The TypeScript, Python and shadcn/ui icons are from Simple Icons (https://simpleicons.org), licensed under CC0-1.0. The fill colour was changed for light and dark themes.
