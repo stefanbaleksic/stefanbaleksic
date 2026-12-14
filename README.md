@@ -1,14 +1,23 @@
-Hi 👋 My name is Stefan B. Aleksić
-==================================
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header/header-dark.svg" /><img src="assets/header/header-light.svg" width="100%" alt="Stefan B. Aleksić. Senior Product Designer. PhD candidate in Software Engineering. Based in Kruševac, Serbia." /></picture>
 
-Senior Product Designer · Design Systems · AI-assisted design-to-code · PhD researcher (HCI)
---------------------------------------------------------------------------------------------
+I am a senior product designer and a PhD candidate in software engineering. I work on enterprise software, where I design security and access-management workflows and lead design system work across multiple applications. My background covers both design and code, so I work on the full path from a Figma library to tested components in production.
 
-I design enterprise products and build the systems behind them. My work covers design systems, security UX (authentication, authorization and access management) and AI-assisted design-to-code. I am also a PhD researcher in software engineering, with a focus on HCI, accessibility and AI.
+My research examines how design systems move from design tools into production code. I study AI-assisted design-to-code generation, how well generated interfaces keep accessibility (WCAG 2.1) and responsiveness, and how a design system must be documented so that both people and AI models can apply it correctly. To support this work, I publish open datasets on public design systems, their documentation, artefacts, icon sets and fonts.
 
-* 🌍  I'm based in Serbia
-* 🧠  I'm currently learning AI-assisted design-to-code workflows with MCP
-* 👥  I'm looking to collaborate on open-source design systems and accessibility research
+I hold an MSc in software engineering. My research interests are software engineering, human-computer interaction, user interface design and artificial intelligence.
+
+**Focus**<br />
+Design systems, security UX (authentication, authorization and access management), accessibility, interaction design.
+
+**Current work**<br />
+AI-assisted design-to-code workflows with the Model Context Protocol (MCP).
+
+**Collaboration**<br />
+Open-source design systems and accessibility research.
+
+<br />
+
+### Tools
 
 <p align="left">
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/javascript-dark.svg" /><img src="assets/icons/javascript-light.svg" width="32" height="32" alt="JavaScript" title="JavaScript" /></picture></a>&nbsp;
