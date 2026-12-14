@@ -31,10 +31,8 @@ I design enterprise products and build the systems behind them. My work covers d
 <a href="https://www.facebook.com/stefanbaleksic" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/facebook-dark.svg" /><img src="assets/icons/facebook-light.svg" width="32" height="32" alt="Facebook" title="Facebook" /></picture></a>
 </p>
 
-### Badges
+### GitHub activity
 
-<b>My GitHub Stats</b>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/contributions-dark.svg" /><img src="assets/stats/contributions-light.svg" width="100%" alt="GitHub contributions: total, current streak and longest streak" /></picture>
 
-<a href="http://www.github.com/stefanbaleksic"><img src="https://github-readme-streak-stats.herokuapp.com/?user=stefanbaleksic&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/stefanbaleksic" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stefanbaleksic&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20Languages" alt="Top Languages" /></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/languages-dark.svg" /><img src="assets/stats/languages-light.svg" width="100%" alt="Top languages by share of code in public repositories" /></picture>
