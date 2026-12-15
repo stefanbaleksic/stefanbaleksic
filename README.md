@@ -6,7 +6,7 @@ My research examines how design systems move from design tools into production c
 
 I hold an MSc and two bachelor's degrees, all in software engineering. Before university, I completed secondary technical school as a computer electrical technician. I have won awards at informatics competitions. My research interests are software engineering, human-computer interaction, user interface design and artificial intelligence.
 
-Outside my job, I contribute to local community projects in Kruševac. I am a member of ORS, the Association of People with Rheumatic Diseases of Serbia, where I volunteer as a researcher and support the association as a donor.
+Outside my job, I contribute to local community projects in Kruševac. I am a member of ORS, the Association of Rheumatic Disease Patients of Serbia, where I volunteer as a researcher and support the association as a donor.
 
 **Focus**<br />
 Design systems, security UX (authentication, authorization and access management), accessibility, interaction design.
